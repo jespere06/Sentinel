@@ -1,0 +1,42 @@
+{
+  "tools": [
+    {
+      "id": "github.update_secret",
+      "provider": "github",
+      "requiredScopes": [
+        "repo",
+        "admin:repo_hook"
+      ],
+      "allowedDestinationDomains": [
+        "api.github.com",
+        "github.com"
+      ],
+      "requiresStepUp": true
+    },
+    {
+      "id": "vercel.update_env",
+      "provider": "vercel",
+      "requiredScopes": [
+        "project.write",
+        "deployment.write"
+      ],
+      "allowedDestinationDomains": [
+        "api.vercel.com",
+        "vercel.com"
+      ],
+      "requiresStepUp": true
+    },
+    {
+      "id": "vercel.deploy",
+      "provider": "vercel",
+      "requiredScopes": [
+        "deployment.write"
+      ],
+      "allowedDestinationDomains": [
+        "api.vercel.com",
+        "vercel.com"
+      ],
+      "requiresStepUp": true
+    }
+  ]
+}

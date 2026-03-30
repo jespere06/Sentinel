@@ -1,0 +1,11 @@
+.DS_Store
+.env.local
+.next/
+.sentinel-cache/
+.vercel/
+node_modules/
+tsconfig.tsbuildinfo
+*.psd
+scan.py
+*project*dump*
+*project_dump*
